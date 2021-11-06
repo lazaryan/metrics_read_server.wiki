@@ -11,3 +11,4 @@
 
 * доска со всеми задачами ([link](https://github.com/lazaryan/metrics_read_server/projects/1))
 * информация об реализации Front-end-а ([link](https://github.com/lazaryan/metrics_read_server/wiki/Frontend))
+* информация об реализации Back-end-а ([link](https://github.com/lazaryan/metrics_read_server/wiki/Backend))
