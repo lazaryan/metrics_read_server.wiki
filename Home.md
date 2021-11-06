@@ -7,3 +7,7 @@
 - OS Windows/Linux
 - Node.js LTS Version (14+)
 
+## Основные ссылки
+
+* доска со всеми задачами ([link](https://github.com/lazaryan/metrics_read_server/projects/1))
+* информация об реализации Front-end-а ([link](https://github.com/lazaryan/metrics_read_server/wiki/Frontend))
