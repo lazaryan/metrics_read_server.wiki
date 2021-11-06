@@ -12,3 +12,33 @@
 * доска со всеми задачами ([link](https://github.com/lazaryan/metrics_read_server/projects/1))
 * информация об реализации Front-end-а ([link](https://github.com/lazaryan/metrics_read_server/wiki/Frontend))
 * информация об реализации Back-end-а ([link](https://github.com/lazaryan/metrics_read_server/wiki/Backend))
+
+## Как работать с системой
+
+
+Перед началом работы необходимо скачать все зависимости. Для этого выполните команду
+
+```bash
+npm run install_all
+```
+
+Для дальнейшей работы необходимо запустить 2 сервера:
+
+1) основной сервер
+2) `api getaway` сервер, доступный в сети
+
+Для этого необохдимо открыть 2 терминала и выполнить команды:
+
+1 терминал
+
+```bash
+npm run back
+```
+
+2 терминал
+
+```bash
+npm run front
+```
+
+Дальше приложение будет доступно на `3001` порту.
